@@ -39,6 +39,6 @@ twig:
           - [addGlobal, ['my-global-variable', "I am global"]]
 ```
 
-For further configuration possibilities visit the [Twig project page](http://twig.sensiolabs.org/documentation)
+For further configuration possibilities visit the [Twig project page](http://twig.sensiolabs.org/documentation) and the [Symfony service container documentation](http://symfony.com/doc/current/service_container.html)
 
 That's it.
