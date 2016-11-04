@@ -1,3 +1,6 @@
+# Installation
+`composer require doctrine/dbal`
+
 # Configuration
 
 1. Create a dbal.yml file in the app/config/services directory
