@@ -38,6 +38,6 @@ services:
       - '@dbal_config'
 ```
 
-For further configuration possibilities visit the [Dbal project page](http://docs.doctrine-project.org/projects/doctrine-dbal/en/latest/index.html)
+For further configuration possibilities visit the [Dbal project page](http://docs.doctrine-project.org/projects/doctrine-dbal/en/latest/index.html) and the [Symfony service container documentation](http://symfony.com/doc/current/service_container.html)
 
 That's it.
