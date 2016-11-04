@@ -1,3 +1,6 @@
+# Installation
+`composer require twig/twig`
+
 # Configuration
 
 1. Create a twig.yml file in the app/config/services directory
@@ -35,5 +38,7 @@ twig:
           - [addGlobal, ['env', "%kernel.environment%"]]
           - [addGlobal, ['my-global-variable', "I am global"]]
 ```
+
+For further configuration possibilities visit the [Twig project page](http://twig.sensiolabs.org/documentation)
 
 That's it.
