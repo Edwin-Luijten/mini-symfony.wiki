@@ -1,5 +1,3 @@
-# Companion bundle
-
 The companion bundle adds several utilities from the FrameworkBundle.  
 There is also a debugbar included.
 
